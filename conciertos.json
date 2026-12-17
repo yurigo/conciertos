@@ -1,0 +1,86 @@
+[
+  {
+    "fecha": "2027-05-29",
+    "lugar": "Auditorio Imaginario",
+    "localidad": "Tarragona",
+    "ficticio": true
+  },
+  {
+    "fecha": "2027-04-17",
+    "lugar": "Centro Cívico de Prueba",
+    "localidad": "Lleida",
+    "ficticio": true
+  },
+  {
+    "fecha": "2027-03-13",
+    "lugar": "Teatro del Ejemplo",
+    "localidad": "Girona",
+    "ficticio": true
+  },
+  {
+    "fecha": "2027-02-20",
+    "lugar": "Ateneo Simulado",
+    "localidad": "Mataró",
+    "ficticio": true,
+    "material": [
+      {
+        "tipo": "cartel",
+        "titulo": "Póster de la gira de invierno",
+        "url": "/cartel-mataro.svg",
+        "credito": "Diseño ficticio creado para pruebas de interfaz."
+      }
+    ]
+  },
+  {
+    "fecha": "2027-01-23",
+    "lugar": "Sala Inventada",
+    "localidad": "Barcelona",
+    "ficticio": true
+  },
+  {
+    "fecha": "2026-11-07",
+    "lugar": "Café Teatro de Muestra",
+    "localidad": "Sabadell",
+    "ficticio": true,
+    "material": [
+      {
+        "tipo": "foto",
+        "titulo": "Ilustración del concierto",
+        "url": "/escenario.svg",
+        "credito": "Ilustración SVG original creada para este proyecto. Sin derechos de terceros."
+      }
+    ]
+  },
+  {
+    "fecha": "2026-09-12",
+    "lugar": "Plaza Mayor de Ejemplo",
+    "localidad": "Vic",
+    "ficticio": true
+  },
+  {
+    "fecha": "2026-06-20",
+    "lugar": "Fiesta Mayor de Prueba",
+    "localidad": "Terrassa",
+    "ficticio": true
+  },
+  {
+    "fecha": "2026-04-04",
+    "lugar": "Bodega Cultural Inventada",
+    "localidad": "Reus",
+    "ficticio": true,
+    "material": [
+      {
+        "tipo": "audio",
+        "titulo": "Grabación de prueba en directo",
+        "url": "/audio-reus.mp3",
+        "credito": "Archivo de audio de muestra."
+      }
+    ]
+  },
+  {
+    "fecha": "2025-12-13",
+    "lugar": "Micro abierto Ficticio",
+    "localidad": "Barcelona",
+    "ficticio": true
+  }
+]
